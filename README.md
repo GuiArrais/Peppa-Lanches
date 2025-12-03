@@ -1,8 +1,9 @@
-# 🍔 Exercício BDD – Hamburgueria Peppa Lanches
+
+#  Exercício BDD – Hamburgueria Peppa Lanches
 
 Projeto de testes BDD (Behavior Driven Development) utilizando **Cucumber** e **JUnit** para validar o sistema de pedidos de uma hamburgueria.
 
-## 📋 Descrição do Projeto
+##  Descrição do Projeto
 
 Este projeto implementa testes automatizados em BDD para o sistema de pedidos da **Peppa Lanches**, uma hamburgueria que oferece itens como x-bacon, x-salada e batata frita. Os testes validam:
 
@@ -12,7 +13,7 @@ Este projeto implementa testes automatizados em BDD para o sistema de pedidos da
 - Aplicação de descontos
 - Cálculo do tempo estimado de preparo
 
-## 🗂️ Estrutura do Projeto
+##  Estrutura do Projeto
 
 ```
 hamburgueria-bdd
@@ -36,7 +37,7 @@ hamburgueria-bdd
             └─ pedidos.feature            # Cenários BDD em Gherkin (PT-BR)
 ```
 
-## 🧪 Cenários de Teste
+##  Cenários de Teste
 
 O arquivo `pedidos.feature` contém 5 cenários de teste:
 
@@ -46,14 +47,14 @@ O arquivo `pedidos.feature` contém 5 cenários de teste:
 4. **@desconto** - Pedido com desconto de 10%
 5. **@sla** - Cálculo do tempo estimado de preparo
 
-## 📚 Regras de Negócio Implementadas
+##  Regras de Negócio Implementadas
 
 - Os nomes dos itens devem corresponder exatamente ao cardápio
 - Itens inexistentes retornam: **"Item indisponível no cardápio"**
 - Quantidades inválidas (≤ 0) retornam: **"Quantidade inválida"**
 - Tempo estimado de preparo: **8 + (2 × quantidade total)** minutos
 
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 - **Java 11**
 - **Maven 3.6+**
@@ -61,7 +62,7 @@ O arquivo `pedidos.feature` contém 5 cenários de teste:
 - **JUnit Jupiter 5.11.3** (Framework de testes)
 - **JUnit Platform Suite 1.11.3** (Execução de testes)
 
-## 🚀 Como Executar
+##  Como Executar
 
 ### Pré-requisitos
 
@@ -90,15 +91,7 @@ mvn test -Dcucumber.filter.tags="@feliz"
 mvn test -Dcucumber.filter.tags="@inexistente or @quantidade"
 ```
 
-## 📊 Relatórios
-
-Após a execução dos testes, os relatórios são gerados em:
-
-- **HTML**: `target/cucumber-reports.html`
-- **JSON**: `target/cucumber.json`
-- **Surefire Reports**: `target/surefire-reports/`
-
-## ✅ Resultado dos Testes
+##  Resultado dos Testes
 
 ```
 [INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0
@@ -107,10 +100,8 @@ Após a execução dos testes, os relatórios são gerados em:
 
 Todos os 5 cenários foram implementados e estão passando com sucesso! ✨
 
-## 👥 Autores
+##  Autores
+Yann Reis - 42414810
+Guilherme Arrais - 42413847
 
 Exercício desenvolvido para a disciplina de **Garantia de Qualidade de Software (GQS)** - 2025/2
-
-## 📝 Licença
-
-Este projeto é de uso acadêmico.
